@@ -1,16 +1,11 @@
-# React + Vite
+# Buggie UI
+React + Vite frontend. `npm install && npm run dev`.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- `src/styles/tokens.css` – colors, type, spacing, radii (edit here to retheme)
+- `src/components/ui.jsx` – Button, Card, Field, Input, Select, Badge, Avatar, Modal, IssuesTable
+- `src/components/Layout.jsx` – shared Sidebar + Topbar (all app screens)
+- `src/pages/*` – Dashboard, Projects, ProjectIssues, IssueDetails, MyIssues, Auth (login/register)
+- `src/data/mock.js` – replace with your Express/Mongo API calls
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Routes: `/` `/projects` `/projects/:id` `/issues/:id` `/my-issues` `/login` `/register`
+To merge into an existing client: copy `src/` folders, add `lucide-react react-router-dom`, import both CSS files in your entry.

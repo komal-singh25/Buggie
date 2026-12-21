@@ -1,0 +1,13 @@
+/* Buggie design tokens — single source of truth */
+:root{
+  --bg:#111318; --surface:#191D24; --surface-2:#1F242D; --surface-hover:#232933;
+  --border:#2A303B; --border-strong:#3A4250;
+  --text:#E8EAF0; --text-muted:#9AA3B2; --text-faint:#6B7383;
+  --accent:#8B7CF6; --accent-hover:#9C8FF8; --accent-soft:rgba(139,124,246,.14);
+  --success:#4ADE80; --warning:#FBBF24; --danger:#F87171; --info:#60A5FA;
+  --font:'Inter','Geist',system-ui,sans-serif;
+  --fs-xs:12px; --fs-sm:13px; --fs-md:14px; --fs-lg:16px; --fs-xl:20px; --fs-2xl:24px;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-xl:16px;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px;
+  --sidebar-w:240px; --topbar-h:56px;
+}
